@@ -1,0 +1,14 @@
+C:\Users\Usuario\PROJECTS\backend\tde02-backend\tde02-backend\bin\Debug\net9.0\tde02-backend.exe
+C:\Users\Usuario\PROJECTS\backend\tde02-backend\tde02-backend\bin\Debug\net9.0\tde02-backend.deps.json
+C:\Users\Usuario\PROJECTS\backend\tde02-backend\tde02-backend\bin\Debug\net9.0\tde02-backend.runtimeconfig.json
+C:\Users\Usuario\PROJECTS\backend\tde02-backend\tde02-backend\bin\Debug\net9.0\tde02-backend.dll
+C:\Users\Usuario\PROJECTS\backend\tde02-backend\tde02-backend\bin\Debug\net9.0\tde02-backend.pdb
+C:\Users\Usuario\PROJECTS\backend\tde02-backend\tde02-backend\obj\Debug\net9.0\tde02-backend.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usuario\PROJECTS\backend\tde02-backend\tde02-backend\obj\Debug\net9.0\tde02-backend.AssemblyInfoInputs.cache
+C:\Users\Usuario\PROJECTS\backend\tde02-backend\tde02-backend\obj\Debug\net9.0\tde02-backend.AssemblyInfo.cs
+C:\Users\Usuario\PROJECTS\backend\tde02-backend\tde02-backend\obj\Debug\net9.0\tde02-backend.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\PROJECTS\backend\tde02-backend\tde02-backend\obj\Debug\net9.0\tde02-backend.dll
+C:\Users\Usuario\PROJECTS\backend\tde02-backend\tde02-backend\obj\Debug\net9.0\refint\tde02-backend.dll
+C:\Users\Usuario\PROJECTS\backend\tde02-backend\tde02-backend\obj\Debug\net9.0\tde02-backend.pdb
+C:\Users\Usuario\PROJECTS\backend\tde02-backend\tde02-backend\obj\Debug\net9.0\tde02-backend.genruntimeconfig.cache
+C:\Users\Usuario\PROJECTS\backend\tde02-backend\tde02-backend\obj\Debug\net9.0\ref\tde02-backend.dll
